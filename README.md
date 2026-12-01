@@ -23,3 +23,7 @@ npm run preview
 ```
 
 The site contains no wallet connection, purchase flow, contract address, price/market data, or trading links.
+
+## Trading indicator (separate from the site)
+
+`indicators/chipcat-flow/` holds **ChipCat Flow**, a TradingView Pine Script indicator and strategy. It is not part of the website build. See `indicators/chipcat-flow/README.md` for setup and testing.
